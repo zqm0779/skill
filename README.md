@@ -857,7 +857,7 @@ MIT License
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `f6567d5`
+Latest commit: `016ea51`
 
 ### Packages
 
