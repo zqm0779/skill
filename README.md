@@ -913,7 +913,7 @@ MIT License
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `5e6ba36`
+Latest commit: `20350dc`
 
 ### Packages
 
